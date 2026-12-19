@@ -1,26 +1,16 @@
-# IP段匹配
+# 我的代理规则集 — 本人维护，收录被分错、应走代理的域名
+# 格式：一行一条，只写类型和域名，不带策略（策略在引用处统一指定）
+# 2026-12-19 已与 Clash/Surge 引用的 87 份规则集逐条比对：已被 Global/Steam 等代理集覆盖的 19 条已删除
+# 被 ChinaMax 直连集覆盖的 3 条保留，用于抢先走代理（引用时须排在 ChinaMax 之前）
+IP-CIDR,103.115.43.2/32,no-resolve # (被 ChinaMax 直连集覆盖，保留在 MyProxy 抢先走代理)
+DOMAIN-SUFFIX,browserleaks.com # (被 ChinaMax 直连集覆盖，保留抢先走代理)
+DOMAIN-SUFFIX,piaohua.com # (被 ChinaMax 直连集覆盖，保留抢先走代理)
+DOMAIN-SUFFIX,zhiaon.top # (Surge Modules 模块收集站 son.zhiaon.top，直连打不开，2026-12-19 加入)
 IP-CIDR,142.171.133.131/32,no-resolve
-IP-CIDR,103.115.43.2/32,no-resolve
 IP-CIDR,104.236.69.0/24,no-resolve
 IP-CIDR,95.161.76.0/24,no-resolve
-
-# 国外DNS
-DOMAIN-SUFFIX,dns.google
-DOMAIN-SUFFIX,1dot1dot1dot1.cloudflare-dns.com
-DOMAIN-SUFFIX,dot.sb
-DOMAIN-SUFFIX,dns.umbrella.com
 DOMAIN-SUFFIX,dns.quad9.net
-DOMAIN-SUFFIX,dns.google
-DOMAIN-SUFFIX,cloudflare-dns.com
-DOMAIN-SUFFIX,doh.dns.sb
-DOMAIN-SUFFIX,doh.opendns.com
-DOMAIN-SUFFIX,dns.quad9.net
-DOMAIN-SUFFIX,hk-hkg.doh.sb
-
-# 其他网站
-DOMAIN-SUFFIX,polymarket.com
 DOMAIN-SUFFIX,cacapex.com
-DOMAIN-SUFFIX,1lib.sk
 DOMAIN-SUFFIX,6bcloud.top
 DOMAIN-SUFFIX,viptwo.top
 DOMAIN-SUFFIX,followme.com
@@ -28,55 +18,40 @@ DOMAIN-SUFFIX,followme.ceo
 DOMAIN-SUFFIX,whatsmydns.me
 DOMAIN-SUFFIX,hostloc.net
 DOMAIN-SUFFIX,tmgm.com
-DOMAIN-SUFFIX,plexapp.com
 DOMAIN-SUFFIX,plexmediaserver.com
-DOMAIN-SUFFIX,plex.tv
 DOMAIN-SUFFIX,ip111.cn
-DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,ip-score.com
 DOMAIN-SUFFIX,dnsleaktest.com
 DOMAIN-SUFFIX,asiassn.com
 DOMAIN-SUFFIX,ipleak.net
-DOMAIN-SUFFIX,browserleaks.com
 DOMAIN-SUFFIX,browserleaks.org
 DOMAIN-SUFFIX,browserleaks.net
 DOMAIN-SUFFIX,surfsharkdns.com
 DOMAIN-SUFFIX,llgjc1.com
 DOMAIN-SUFFIX,qichiyu.com
-# DOMAIN-SUFFIX,groq.com
-# DOMAIN-SUFFIX,difyai.com
 DOMAIN-SUFFIX,hsy88.org
 DOMAIN-SUFFIX,xn--mes358acgm99l.com
-
 DOMAIN-SUFFIX,stotik.com
 DOMAIN-SUFFIX,streetfighter.com
 DOMAIN-SUFFIX,capcom.com
 DOMAIN-SUFFIX,fcdn.sk
 DOMAIN-SUFFIX,kooink.com
-DOMAIN-SUFFIX,nodeseek.com
-
 DOMAIN-SUFFIX,kjfx.cc
-
 DOMAIN-SUFFIX,hlive.io
 DOMAIN-SUFFIX,ndmdhs.com
 DOMAIN-SUFFIX,anygate.vip
-DOMAIN-SUFFIX,yfsp.tv
 DOMAIN-SUFFIX,bitwayeat.com
 DOMAIN-SUFFIX,etcbbi.xyz
 DOMAIN-SUFFIX,etcbbf.xyz
 DOMAIN-SUFFIX,etcbbj.xyz
-DOMAIN-SUFFIX,etcbbi.xyz
 DOMAIN-SUFFIX,etcbbh.xyz
-DOMAIN-SUFFIX,etcbbf.xyz
 DOMAIN-SUFFIX,etcbbg.xyz
-DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,pipecdn.vip
 DOMAIN-SUFFIX,wyav.tv
 DOMAIN-SUFFIX,tfboyaac.com
 DOMAIN-SUFFIX,tfboyaab.com
 DOMAIN-SUFFIX,aiyifan.tv
 DOMAIN-SUFFIX,tfboyaaa.com
-
 DOMAIN-SUFFIX,waytogone.com
 DOMAIN-SUFFIX,timeprecei.com
 DOMAIN-SUFFIX,etcbbb.xyz
@@ -85,28 +60,21 @@ DOMAIN-SUFFIX,tfbgaaa.com
 DOMAIN-SUFFIX,etcbba.xyz
 DOMAIN-SUFFIX,tfboyaae.com
 DOMAIN-SUFFIX,tfboyaad.com
-
 DOMAIN-SUFFIX,polivera.ai
-DOMAIN-SUFFIX,asiassn.com
 DOMAIN-SUFFIX,mmcks.top
 DOMAIN-SUFFIX,needay.xyz
 DOMAIN-SUFFIX,mzzxuh.com
 DOMAIN-SUFFIX,lianjiasub.work
 DOMAIN-SUFFIX,muniucloud.pro
 DOMAIN-SUFFIX,kuajing.uk
-DOMAIN-SUFFIX,metacubex.one
 DOMAIN-SUFFIX,xiaoxintv.cc
 DOMAIN-SUFFIX,69yun.top
 DOMAIN-SUFFIX,nivodi.com
-DOMAIN-SUFFIX,steamcommunity.com
-# DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,abcproxy.com
 DOMAIN-SUFFIX,piliapp.com
 DOMAIN-SUFFIX,meijutt.cc
-DOMAIN-SUFFIX,piaohua.com
 DOMAIN-SUFFIX,ip-api.com
 DOMAIN-SUFFIX,browserscan.net
-DOMAIN-SUFFIX,ipify.org
 DOMAIN-SUFFIX,dnscheck.tools
 DOMAIN-SUFFIX,arin.net
 DOMAIN-SUFFIX,null-addr.com
@@ -119,7 +87,6 @@ DOMAIN-SUFFIX,bulianglin.com
 DOMAIN-SUFFIX,coincola.com
 DOMAIN-SUFFIX,coincolacdn.com
 DOMAIN-SUFFIX,colaotc.com
-
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
 IP-CIDR,1.1.1.1/32,no-resolve
