@@ -6,6 +6,8 @@ IP-CIDR,103.115.43.2/32,no-resolve # (被 ChinaMax 直连集覆盖，保留在 M
 DOMAIN-SUFFIX,browserleaks.com # (被 ChinaMax 直连集覆盖，保留抢先走代理)
 DOMAIN-SUFFIX,piaohua.com # (被 ChinaMax 直连集覆盖，保留抢先走代理)
 DOMAIN-SUFFIX,zhiaon.top # (Surge Modules 模块收集站 son.zhiaon.top，直连打不开，2026-12-19 加入)
+DOMAIN-SUFFIX,appinn.net # (小众软件论坛 meta.appinn.net，直连慢，2026-12-20 加入)
+DOMAIN-SUFFIX,appinn.me # (小众软件论坛 CDN h2cdn.appinn.me，直连慢)
 IP-CIDR,142.171.133.131/32,no-resolve
 IP-CIDR,104.236.69.0/24,no-resolve
 IP-CIDR,95.161.76.0/24,no-resolve
