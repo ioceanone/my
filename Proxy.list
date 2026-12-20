@@ -1,16 +1,12 @@
-# 我的代理规则集 — 本人维护，收录被分错、应走代理的域名
-# 格式：一行一条，只写类型和域名，不带策略（策略在引用处统一指定）
-# 2026-12-19 已与 Clash/Surge 引用的 87 份规则集逐条比对：已被 Global/Steam 等代理集覆盖的 19 条已删除
 # 被 ChinaMax 直连集覆盖的 3 条保留，用于抢先走代理（引用时须排在 ChinaMax 之前）
-IP-CIDR,103.115.43.2/32,no-resolve # (被 ChinaMax 直连集覆盖，保留在 MyProxy 抢先走代理)
-DOMAIN-SUFFIX,browserleaks.com # (被 ChinaMax 直连集覆盖，保留抢先走代理)
-DOMAIN-SUFFIX,piaohua.com # (被 ChinaMax 直连集覆盖，保留抢先走代理)
-DOMAIN-SUFFIX,zhiaon.top # (Surge Modules 模块收集站 son.zhiaon.top，直连打不开，2026-12-19 加入)
-DOMAIN-SUFFIX,appinn.net # (小众软件论坛 meta.appinn.net，直连慢，2026-12-20 加入)
-DOMAIN-SUFFIX,appinn.me # (小众软件论坛 CDN h2cdn.appinn.me，直连慢)
+IP-CIDR,103.115.43.2/32,no-resolve
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,piaohua.com
+DOMAIN-SUFFIX,zhiaon.top
+DOMAIN-SUFFIX,appinn.net
+DOMAIN-SUFFIX,appinn.me
 IP-CIDR,142.171.133.131/32,no-resolve
 IP-CIDR,104.236.69.0/24,no-resolve
-IP-CIDR,95.161.76.0/24,no-resolve
 DOMAIN-SUFFIX,dns.quad9.net
 DOMAIN-SUFFIX,cacapex.com
 DOMAIN-SUFFIX,6bcloud.top
@@ -25,8 +21,6 @@ DOMAIN-SUFFIX,ip111.cn
 DOMAIN-SUFFIX,ip-score.com
 DOMAIN-SUFFIX,dnsleaktest.com
 DOMAIN-SUFFIX,asiassn.com
-DOMAIN-SUFFIX,ipleak.net
-DOMAIN-SUFFIX,browserleaks.org
 DOMAIN-SUFFIX,browserleaks.net
 DOMAIN-SUFFIX,surfsharkdns.com
 DOMAIN-SUFFIX,llgjc1.com
@@ -89,11 +83,8 @@ DOMAIN-SUFFIX,bulianglin.com
 DOMAIN-SUFFIX,coincola.com
 DOMAIN-SUFFIX,coincolacdn.com
 DOMAIN-SUFFIX,colaotc.com
-IP-CIDR,8.8.8.8/32,no-resolve
-IP-CIDR,8.8.4.4/32,no-resolve
 IP-CIDR,1.1.1.1/32,no-resolve
 IP-CIDR,1.0.0.1/32,no-resolve
 IP-CIDR,185.222.222.222/32,no-resolve
 IP-CIDR,208.67.222.222/32,no-resolve
 IP-CIDR,208.67.220.220/32,no-resolve
-IP-CIDR,142.250.0.0/16,no-resolve
