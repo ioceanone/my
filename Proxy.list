@@ -5,6 +5,8 @@ DOMAIN-SUFFIX,piaohua.com
 DOMAIN-SUFFIX,zhiaon.top
 DOMAIN-SUFFIX,appinn.net
 DOMAIN-SUFFIX,appinn.me
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,pkg-containers.githubusercontent.com
 IP-CIDR,142.171.133.131/32,no-resolve
 IP-CIDR,104.236.69.0/24,no-resolve
 DOMAIN-SUFFIX,dns.quad9.net
