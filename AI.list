@@ -1,7 +1,5 @@
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,ai.meta.com
-DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,airwallex.com
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.ai
@@ -137,6 +135,7 @@ DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,mercury.com
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midjourney.com
