@@ -87,6 +87,7 @@ DOMAIN-SUFFIX,coincolacdn.com
 DOMAIN-SUFFIX,colaotc.com
 DOMAIN-SUFFIX,laowangfip372.vip
 DOMAIN-SUFFIX,indiegoodies.com
+DOMAIN-SUFFIX,appstoreprice.org
 IP-CIDR,1.1.1.1/32,no-resolve
 IP-CIDR,1.0.0.1/32,no-resolve
 IP-CIDR,185.222.222.222/32,no-resolve
