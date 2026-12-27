@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,pkg-containers.githubusercontent.com
 IP-CIDR,142.171.133.131/32,no-resolve
 IP-CIDR,104.236.69.0/24,no-resolve
 DOMAIN-SUFFIX,dns.quad9.net
+DOMAIN-SUFFIX,tailremote.com
 DOMAIN-SUFFIX,cacapex.com
 DOMAIN-SUFFIX,6bcloud.top
 DOMAIN-SUFFIX,viptwo.top
